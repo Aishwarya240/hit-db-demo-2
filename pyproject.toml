@@ -1,0 +1,17 @@
+[project]
+name = "hit-db-demo-2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Aishwarya240", email = "your-github-email@example.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+hit-db-demo-2 = "hit_db_demo_2:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
